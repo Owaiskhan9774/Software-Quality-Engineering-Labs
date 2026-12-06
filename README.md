@@ -3,7 +3,7 @@
 - **Course Name:** Software Quality Engineering
 - **Student Name:** Owais Khan
 - **Registration Number:** CSC-23F-249
-- **Semester & Section:** [Apna Semester aur Section likhein]
+- **Semester & Section:** 7c
 - **Lab Instructor:** Hassan Raza
 
 ## Description
